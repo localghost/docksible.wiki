@@ -1,0 +1,9 @@
+=======================
+docksible CLI reference
+=======================
+
+options
+-------
+- :code:`--tag/-t`: allows to name the image that is being built. If no name is provided than image will only have id assigned.
+- :code:`--ansible-connector/-c`: allows to choose the connector ansible will use for provisioning the image, it can either be :code:`docker-exec` or :code:`ssh`. In the first case, ansible will provision the image using :code:`docker exec` command. This makes possible to provision the image without the need to have SSH server running in the provisioned container. In the :code:`ssh` case, it is currently required that the base image comes with SSH server installed and configured.
+
