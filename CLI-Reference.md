@@ -4,7 +4,7 @@ Provision docker image `IMAGE` with playbook `PLAYBOOK`.
 
 ### Usage
 ```
-docksible [OPTIONS] IMAGE PLAYBOOK
+docksible [OPTIONS] IMAGE PLAYBOOK [-- ANSIBLE_OPTIONS]
 ```
 
 ### Options
@@ -21,9 +21,9 @@ docksible [OPTIONS] IMAGE PLAYBOOK
 
 - `--inventory-group/-g`: name of the ansible's group the provisioned container should belong to. The option can be repeated multiple times.
 
-### `ansible-playbook` options
+### Ansible options
 
-All arguments passed after `PLAYBOOK`, and separated from the `PLAYBOOK` with `--` (two dashes), will be forwarded directly to the `ansible-playbook` command invoked to provision the provisioned container.
+All arguments passed after `PLAYBOOK`, and separated from `PLAYBOOK` with `--` (two dashes), will be forwarded directly to the `ansible-playbook` command invoked to provision the provisioned container.
 
 ### Examples
 
