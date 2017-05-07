@@ -1,4 +1,4 @@
-## docksible CLI reference
+### Description
 
 Provisions docker image `IMAGE` with playbook `PLAYBOOK`.
 
