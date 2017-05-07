@@ -20,3 +20,19 @@ docksible [OPTIONS] IMAGE PLAYBOOK
 - `--provisioned-name/-n`: name by which it is possible to refer to the provisioned container in ansible scripts. If provided, this name will be used as the name of the provisioned container and as its hostname. The first is needed for `docker-exec` connector and the second for `ssh`.
 
 - `--inventory-group/-g`: name of the ansible's group the provisioned container should belong to. The option can be repeated multiple times.
+
+### `ansible-playbook` options
+
+All arguments passed after `PLAYBOOK`, and separated from the `PLAYBOOK` with `--` (two dashes), will be forwarded directly to the `ansible-playbook` command invoked to provision the provisioned container.
+
+### Examples
+
+Provision CentOS 7.3 image with `docker exec` and assign the provisioned container to ansible groups `docker` and `centos`. Additionally, pass `-vv` option to `ansible-playbook` command.
+```
+docksible -g docker -g centos centos:7.3.1611 playbook.yml -- -vv
+```
+
+The same using `ssh` connector and CentOS 7.3 image pre-provisioned with SSH server.
+```
+docksible -g docker -g centos -c ssh docksible/centos:7.3 playbook.yml -- -vv
+```
