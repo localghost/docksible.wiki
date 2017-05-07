@@ -17,4 +17,4 @@ docksible [OPTIONS] IMAGE PLAYBOOK
 
 - `--builder-image/-b`: docker image of the container acting as provisioner, controller in ansible's terms. By default, `docksible/builder:latest` image is used. It might be convenient to override the image in some use cases, e.g. if some additional python module is needed in the controller which is not provided by the default image.
 
-- `--provisioned-name/-n`: name by which it is possible to refer to the provisioned container in ansible scripts. If provided, this name will be used as the name of the provisioned container and as its hostname. The first is needed for `docker-exec` connector an the second for `ssh`.
+- `--provisioned-name/-n`: name by which it is possible to refer to the provisioned container in ansible scripts. If provided, this name will be used as the name of the provisioned container and as its hostname. The first is needed for `docker-exec` connector and the second for `ssh`.
