@@ -27,7 +27,12 @@ All arguments passed after `PLAYBOOK`, and separated from the `PLAYBOOK` with `-
 
 ### Examples
 
-Provision CentOS 7.3 image with `docker exec` and assign the provisioned container to ansible groups `docker` and `centos`. Additionally, pass `-vv` option to `ansible-playbook` command.
+Provision CentOS 7.3 image with `docker exec`.
+```
+docksible centos:7.3.1611 playbook.yml
+```
+
+The same but additionally assign the provisioned container to ansible groups `docker` and `centos`, and pass `-vv` option to `ansible-playbook` command.
 ```
 docksible -g docker -g centos centos:7.3.1611 playbook.yml -- -vv
 ```
