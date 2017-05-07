@@ -1,6 +1,6 @@
 ### Description
 
-Provisions docker image `IMAGE` with playbook `PLAYBOOK`.
+Provision docker image `IMAGE` with playbook `PLAYBOOK`.
 
 ### Usage
 ```
