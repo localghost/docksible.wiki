@@ -27,7 +27,7 @@ All arguments passed after `PLAYBOOK`, and separated from `PLAYBOOK` with `--` (
 
 ### Examples
 
-Provision CentOS 7.3 image with `docker exec`.
+Provision CentOS 7.3 image using `docker exec`.
 ```
 docksible centos:7.3.1611 playbook.yml
 ```
